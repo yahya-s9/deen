@@ -11,9 +11,9 @@ A handwritten note PDF will be added here for each episode as I go through the s
 | 3 | Why study the Seerah? & Pre-Islamic Arabia | [PDF](<YQ 3_ what is seerah?.pdf>) |
 | 4 | Religious status of the world before Islam | [PDF](<YQ 4_ pre islamic Arabia.pdf>) |
 | 5 | Genealogy & Year of the Elephant | [PDF](<YQ 5_ genealogy and year of elephant.pdf>) |
-| 6 | The Birth of Prophet Muhammed & Why Arabia? |
-| 7 | The early childhood of Prophet Muhammed |
-| 8 | The early manhood of Prophet Muhammed |
+| 6 | The Birth of Prophet Muhammed & Why Arabia? | [PDF](<YQ 6_ Birth of Prophet, Why Arabia.pdf>) |
+| 7 | The early childhood of Prophet Muhammed | [PDF](<YQ 7_ early childhood.pdf>) |
+| 8 | The early manhood of Prophet Muhammed | [PDF](<YQ 8_ Early Manhood.pdf>) |
 | 9 | Marriage to Khadija & Re-building Kaa'ba |
 | 10 | Zayd b. Harithah & Beginning of Revelation |
 | 11 | The Second Revelation |
