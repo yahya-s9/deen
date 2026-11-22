@@ -14,7 +14,7 @@ A handwritten note PDF will be added here for each episode as I go through the s
 | 6 | The Birth of Prophet Muhammed & Why Arabia? | [PDF](<YQ 6_ Birth of Prophet, Why Arabia.pdf>) |
 | 7 | The early childhood of Prophet Muhammed | [PDF](<YQ 7_ early childhood.pdf>) |
 | 8 | The early manhood of Prophet Muhammed | [PDF](<YQ 8_ Early Manhood.pdf>) |
-| 9 | Marriage to Khadija & Re-building Kaa'ba |
+| 9 | Marriage to Khadija & Re-building Kaa'ba | [PDF](<YQ 9_ Marriage to Khadijah & Rebuilding ka3ba.pdf>) |
 | 10 | Zayd b. Harithah & Beginning of Revelation |
 | 11 | The Second Revelation |
 | 12 | Declaration of Prophethood |
