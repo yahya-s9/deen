@@ -15,7 +15,7 @@ A handwritten note PDF will be added here for each episode as I go through the s
 | 7 | The early childhood of Prophet Muhammed | [PDF](<YQ 7_ early childhood.pdf>) |
 | 8 | The early manhood of Prophet Muhammed | [PDF](<YQ 8_ Early Manhood.pdf>) |
 | 9 | Marriage to Khadija & Re-building Kaa'ba | [PDF](<YQ 9_ Marriage to Khadijah & Rebuilding ka3ba.pdf>) |
-| 10 | Zayd b. Harithah & Beginning of Revelation |
+| 10 | Zayd b. Harithah & Beginning of Revelation | [PDF](<YQ 10_ Zayd Ibn Haritha & Beginning of Revelation.pdf>) |
 | 11 | The Second Revelation |
 | 12 | Declaration of Prophethood |
 | 13 | Opposition from the Quraysh |
